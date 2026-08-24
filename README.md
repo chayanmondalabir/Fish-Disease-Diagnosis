@@ -200,10 +200,9 @@ If you use this work, please cite the paper:
 }
 ```
 
-## 👥 Authors
+## 👥 Contact Author
 
 - **Chayan Mondal Abir** — Dept. of Computer Science and Engineering, SRM Institute of Science and Technology, Kattankulathur, India — `abirchayan2000@gmail.com`
-- **Madhumitha Kulandaivel** — Dept. of Computing Technologies, SRM Institute of Science and Technology, Kattankulathur, India — `madhumik1@srmist.edu.in`
 
 ## 📝 License
 
